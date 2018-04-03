@@ -6,4 +6,4 @@ In order to train and evaluate the classifier, we create a training subset that 
 
 We compared the RBF kernel with length-scale=1, and the Matern kernel with length-scale=1 and nu=1.5. For each model, we created the classifier and fit it to the training data. We then computed the predictions using 10-fold cross-validation.
 
-We then evaluated the classifier on the test set using the negative log predictive density (NLPD) as the error metric. The GP classifier using the RBF kernel resulted in an NLPD of 225.966 and the GP classifier using the Matern kernel resulted in an NLPD of 228.414.
+We then evaluated the classifier on the test set using the negative log likelihood (NLL) as the error metric. The GP classifier using the RBF kernel resulted in an NLL of 693.147 and the GP classifier using the Matern kernel resulted in an NLL of 556.709.
