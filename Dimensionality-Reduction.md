@@ -1,0 +1,6 @@
+# Principal Component Analysis (PCA)
+We decided to perform PCA using scikit-learn's PCA module on the [iris flower data set](https://archive.ics.uci.edu/ml/datasets/iris) because our data set had categorical features. It has four features.
+
+We used scikit-learn's Ridge Classifier as our linear classifier in order to compare differences in running PCA with varying number of components. It was clear there was a tradeoff in accuracy vs. efficiency. As the number of principal components increased, the accuracy increased. Without running PCA, the accuracy was 86.84% whereas with two principal components the accuracy was 81.58%. We believe this only dropped slightly because the first principal component was able to explain most of the variance.
+
+To be able to visualize this process, we chose to have two principal components, which ended up only hurting the accuracy of the linear classifier by a few percent. The final plot shows a minor loss in information/variance in sepal length and sepal width. 
