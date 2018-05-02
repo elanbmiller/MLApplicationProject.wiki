@@ -1,4 +1,4 @@
-# Gaussian Process Classification
+# Gaussian Process Classifier
 
 We used scikit-learn's [Gaussian Process Classifier](http://scikit-learn.org/stable/modules/generated/sklearn.gaussian_process.GaussianProcessClassifier.html) as our classifier. It performs Gaussian Process (GP) classification using a Laplace approximation.
 
