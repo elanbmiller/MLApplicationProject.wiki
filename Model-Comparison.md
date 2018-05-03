@@ -1,3 +1,4 @@
+# Model Comparison
 We used 10-fold cross validation for each of the previous models and techniques we've used, and we repeated this 10 times for average results to accurately represent our models.
 
 We performed this on our Ridge Classifier, Gaussian Processes (using both and RBF kernel and a Matern kernel), as well as PCA. We again performed PCA on the Iris data set; we couldn't use it on our data set because it contains categorical features.
